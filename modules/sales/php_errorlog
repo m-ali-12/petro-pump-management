@@ -1,0 +1,5 @@
+[27-Jan-2026 17:27:47 UTC] PHP Warning:  Undefined array key "opening_reading" in /home/customer/www/petroleum.moversloader.com/public_html/modules/sales/process_sale.php on line 9
+[27-Jan-2026 17:27:47 UTC] PHP Warning:  Undefined array key "closing_reading" in /home/customer/www/petroleum.moversloader.com/public_html/modules/sales/process_sale.php on line 10
+[27-Jan-2026 17:35:16 UTC] PHP Warning:  Undefined array key "opening_reading" in /home/customer/www/petroleum.moversloader.com/public_html/modules/sales/process_sale.php on line 9
+[27-Jan-2026 17:35:16 UTC] PHP Warning:  Undefined array key "closing_reading" in /home/customer/www/petroleum.moversloader.com/public_html/modules/sales/process_sale.php on line 10
+[27-Jan-2026 17:35:16 UTC] PHP Warning:  Undefined array key "rate_per_litre" in /home/customer/www/petroleum.moversloader.com/public_html/modules/sales/process_sale.php on line 11

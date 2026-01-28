@@ -1,0 +1,19 @@
+[27-Jan-2026 15:54:57 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dbia2xhq3p062d.expenses' doesn't exist in /home/customer/www/petroleum.moversloader.com/public_html/reports/profit_loss.php:20
+Stack trace:
+#0 /home/customer/www/petroleum.moversloader.com/public_html/reports/profit_loss.php(20): PDO->query('SELECT \r\n      ...')
+#1 {main}
+  thrown in /home/customer/www/petroleum.moversloader.com/public_html/reports/profit_loss.php on line 20
+[27-Jan-2026 17:41:14 UTC] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/customer/www/petroleum.moversloader.com/public_html/reports/monthly_report.php on line 72
+[27-Jan-2026 17:41:20 UTC] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/customer/www/petroleum.moversloader.com/public_html/reports/monthly_report.php on line 72
+[27-Jan-2026 17:44:39 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/customer/www/petroleum.moversloader.com/public_html/reports/summary_table.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/customer/www/petroleum.moversloader.com/public_html/reports/summary_table.php on line 17
+[27-Jan-2026 17:48:17 UTC] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/customer/www/petroleum.moversloader.com/public_html/reports/monthly_report.php on line 72
+[27-Jan-2026 17:52:16 UTC] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/customer/www/petroleum.moversloader.com/public_html/reports/monthly_report.php on line 72
+[27-Jan-2026 18:08:16 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../../config.php' (include_path='.:/usr/local/php82/pear') in /home/customer/www/petroleum.moversloader.com/public_html/reports/summary_table.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/customer/www/petroleum.moversloader.com/public_html/reports/summary_table.php on line 2
+[28-Jan-2026 07:02:14 UTC] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/customer/www/petroleum.moversloader.com/public_html/reports/monthly_report.php on line 72
+[28-Jan-2026 07:03:12 UTC] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/customer/www/petroleum.moversloader.com/public_html/reports/monthly_report.php on line 72

@@ -1,0 +1,33 @@
+-- Product Table
+CREATE TABLE products (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    name VARCHAR(50),
+    purchase_rate DECIMAL(10,2),
+    sale_rate DECIMAL(10,2),
+    stock_qty DECIMAL(15,2)
+);
+
+-- Daily Sales Table (Based on your image)
+CREATE TABLE daily_sales (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    sale_date DATE,
+    nozzle_id INT,
+    opening_reading DECIMAL(15,3),
+    closing_reading DECIMAL(15,3),
+    total_litres DECIMAL(15,3),
+    rate_per_litre DECIMAL(10,2),
+    total_amount DECIMAL(15,2),
+    cash_collected DECIMAL(15,2),
+    credit_amount DECIMAL(15,2)
+);
+
+-- Credit Ledger
+CREATE TABLE credit_ledger (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    customer_name VARCHAR(100),
+    sale_id INT,
+    debit DECIMAL(15,2),
+    credit DECIMAL(15,2),
+    balance DECIMAL(15,2),
+    entry_date TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);

@@ -1,0 +1,10 @@
+[27-Jan-2026 16:06:52 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dbia2xhq3p062d.credit_ledger' doesn't exist in /home/customer/www/petroleum.moversloader.com/public_html/modules/credit/add_credit.php:9
+Stack trace:
+#0 /home/customer/www/petroleum.moversloader.com/public_html/modules/credit/add_credit.php(9): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/customer/www/petroleum.moversloader.com/public_html/modules/credit/add_credit.php on line 9
+[27-Jan-2026 16:09:23 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dbia2xhq3p062d.credit_ledger' doesn't exist in /home/customer/www/petroleum.moversloader.com/public_html/modules/credit/ledger.php:7
+Stack trace:
+#0 /home/customer/www/petroleum.moversloader.com/public_html/modules/credit/ledger.php(7): PDO->query('SELECT * FROM c...')
+#1 {main}
+  thrown in /home/customer/www/petroleum.moversloader.com/public_html/modules/credit/ledger.php on line 7
